@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sp-suite-bg: #24213B;
+    --sp-brand-magenta: #A8007B;
+    --sp-brand-magenta-dark: #8B0066;
+    --sp-plum-dark: #251D3A;
+    --sp-canvas: #F3F2F5;
+    --sp-surface: #FFFFFF;
+    --sp-surface-muted: #E6E6E9;
+    --sp-text-primary: #1F1D2B;
+    --sp-text-secondary: #5C596B;
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    background-color: var(--sp-canvas);
+    color: var(--sp-text-primary);
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
