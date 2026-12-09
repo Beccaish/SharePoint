@@ -1,12 +1,18 @@
 import React, { useState } from 'react';
 import { NewsArtKind } from '../types/portal';
 
+import heroMountainImage from '../assets/images/hero_mountain_hikers_1796774674129.jpg';
+import johnSmithAvatarImage from '../assets/images/avatar_john_smith_1796774674843.jpg';
+import wordTutorialImage from '../assets/images/news_word_tutorial_1796774674845.jpg';
+import charityHikeImage from '../assets/images/news_charity_hike_1796774675157.jpg';
+import notebookDeskImage from '../assets/images/news_notebook_desk_1796774675822.jpg';
+
 const IMAGE_PATHS = {
-  hero: '/src/assets/images/hero_mountain_hikers_1796774674129.jpg',
-  avatar: '/src/assets/images/avatar_john_smith_1796774674843.jpg',
-  word: '/src/assets/images/news_word_tutorial_1796774674845.jpg',
-  hiking: '/src/assets/images/news_charity_hike_1796774675157.jpg',
-  notebook: '/src/assets/images/news_notebook_desk_1796774675822.jpg',
+  hero: heroMountainImage,
+  avatar: johnSmithAvatarImage,
+  word: wordTutorialImage,
+  hiking: charityHikeImage,
+  notebook: notebookDeskImage,
 };
 
 export const HeroMountainsArtwork: React.FC<{ className?: string }> = ({ className = '' }) => {

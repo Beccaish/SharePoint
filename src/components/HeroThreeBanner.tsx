@@ -6,7 +6,9 @@ import {
   scheduleSoftwareFrame,
 } from '../utils/webglHelpers';
 
-const HERO_IMAGE_URL = '/src/assets/images/hero_mountain_hikers_1796774674129.jpg';
+import heroMountainImage from '../assets/images/hero_mountain_hikers_1796774674129.jpg';
+
+const HERO_IMAGE_URL = heroMountainImage;
 
 const _targetPointer = new THREE.Vector2(0, 0);
 
